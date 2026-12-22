@@ -8,7 +8,7 @@
 */
 window.PULSE_CONFIG = {
   // Paste your Client ID between the quotes. It ends in .apps.googleusercontent.com
-  googleClientId: 'PASTE-YOUR-CLIENT-ID-HERE.apps.googleusercontent.com',
+  googleClientId: '916066090223-ar943hd3car3eu7kq5ocd0i27sja87o8.apps.googleusercontent.com',
 
   // Optional: the name of the file Pulse keeps in your Google Drive. Don't rename the file in Drive.
   fileName: 'Pulse data.json',
